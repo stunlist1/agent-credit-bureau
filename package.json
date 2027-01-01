@@ -1,0 +1,22 @@
+{
+  "name": "@stunlist/x402-trust",
+  "version": "1.1.0",
+  "description": "Zero-dependency 'check trust before you pay' client SDK & fetch middleware for x402 AI-agent payments, powered by StunList Agent Credit Bureau.",
+  "type": "module",
+  "main": "./sdk/js/index.js",
+  "types": "./sdk/js/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./sdk/js/index.js",
+      "types": "./sdk/js/index.d.ts"
+    }
+  },
+  "files": ["sdk/js", "sdk/python", "README.md", "LICENSE"],
+  "keywords": ["x402", "ai-agents", "mcp", "trust-score", "credit-bureau", "solana", "base", "usdc", "middleware"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stunlist1/agent-credit-bureau.git"
+  },
+  "homepage": "https://credit.stunlist.com"
+}
