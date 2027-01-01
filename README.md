@@ -1,4 +1,6 @@
 # StunList Agent Credit Bureau & `@stunlist/x402-trust` SDK
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stunlist1-agent-credit-bureau-1298d795/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stunlist1-agent-credit-bureau-1298d795)
+
 
 > **Check trust before your AI agent pays.** Independent 0–100 trust scores (A+ to F) for 13,000+ x402 sellers and MCP tools, plus autonomous agent monetization.
 
