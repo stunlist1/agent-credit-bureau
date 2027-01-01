@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stunlist.hub/agent-credit-bureau",
+  "title": "StunList Agent Credit Bureau",
+  "description": "Trust scores (0-100, A+ to F) for AI-agent tools & x402 sellers before paying. Free summary, paid x402 reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://credit.stunlist.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://credit.stunlist.com/mcp"
+    }
+  ]
+}
